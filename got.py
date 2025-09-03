@@ -1,6 +1,6 @@
 my_list = []  # Step 1: Create an empty list
 
-# Step 2: Collect inputs in a loop
+# Step 2: Collect inputs in a loop.
 while True:
     val = input("Enter a list element (or press Enter to finish): ")
     if val == "":  # If the user presses Enter without typing a number
